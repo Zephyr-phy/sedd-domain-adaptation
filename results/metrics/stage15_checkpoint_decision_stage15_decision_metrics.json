@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-07-06T18:33:16",
+  "stage": 15,
+  "final_recommended_model": "domain_sft_v2_240",
+  "final_recommended_model_path": "/home/asus/SEDD-TakeHome/outputs/domain_sft_v2_steps240/hf_model",
+  "backup_model": "domain_sft_v2_120",
+  "backup_model_path": "/home/asus/SEDD-TakeHome/outputs/domain_sft_v2/hf_model",
+  "experimental_model_not_selected": "preference_from_240",
+  "experimental_model_path": "/home/asus/SEDD-TakeHome/outputs/stage13_preference_self_train/models/preference_sft_from_240/hf_model",
+  "reason_summary": [
+    "domain_sft_v2_240 gives the strongest overall conditional generation quality in the post-preference evaluation.",
+    "domain_sft_v2_120 has competitive held-out loss and reward score, but domain_sft_v2_240 is more stable across reward variants and candidate ranking.",
+    "preference self-training improves some preference/loss indicators but does not yet outperform domain_sft_v2_240 in generation diagnostics.",
+    "The safest final decision is to use domain_sft_v2_240 as the main demo/checkpoint and keep preference self-training as an exploratory extension."
+  ],
+  "rollback_policy": {
+    "stage15_only_creates": "/home/asus/SEDD-TakeHome/outputs/stage15_checkpoint_decision",
+    "to_remove_stage15": "rm -rf /home/asus/SEDD-TakeHome/outputs/stage15_checkpoint_decision",
+    "does_not_modify_previous_checkpoints": true
+  },
+  "model_paths_exist": {
+    "baseline_sedd_small": true,
+    "mini_sft_v1": true,
+    "domain_sft_v2_120": true,
+    "domain_sft_v2_180": true,
+    "domain_sft_v2_240": true,
+    "domain_sft_v2_300": true,
+    "preference_from_120": true,
+    "preference_from_240": true
+  },
+  "stage_files_found": {
+    "stage4_comparison_report": "/home/asus/SEDD-TakeHome/outputs/stage4_analysis/stage4_comparison_report.md",
+    "stage4_comparison_metrics": "/home/asus/SEDD-TakeHome/outputs/stage4_analysis/stage4_comparison_metrics.json",
+    "stage7_ablation_report": "/home/asus/SEDD-TakeHome/outputs/stage7_ablation/seeded_eval_step_ablation.md",
+    "stage7_ablation_metrics": "/home/asus/SEDD-TakeHome/outputs/stage7_ablation/seeded_eval_step_ablation.json",
+    "stage8_seed_report": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/reports/stage8_seed_robustness_report.md",
+    "stage8_seed_metrics": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/metrics/stage8_seed_robustness_metrics.json",
+    "stage9_reward_report": "/home/asus/SEDD-TakeHome/outputs/stage9_reward_candidates/reports/stage9_reward_candidates_report.md",
+    "stage9_reward_metrics": "/home/asus/SEDD-TakeHome/outputs/stage9_reward_candidates/metrics/stage9_reward_candidate_metrics.json",
+    "stage10_reward_ablation_report": "/home/asus/SEDD-TakeHome/outputs/stage10_reward_ablation/reports/stage10_reward_ablation_report.md",
+    "stage10_reward_ablation_metrics": "/home/asus/SEDD-TakeHome/outputs/stage10_reward_ablation/metrics/stage10_reward_ablation_metrics.json",
+    "stage11_preference_report": "/home/asus/SEDD-TakeHome/outputs/stage11_preference_pairs/reports/stage11_preference_pair_report.md",
+    "stage11_preference_metrics": "/home/asus/SEDD-TakeHome/outputs/stage11_preference_pairs/metrics/stage11_preference_pair_metrics.json",
+    "stage12_filter_report": "/home/asus/SEDD-TakeHome/outputs/stage12_preference_filter/reports/stage12_preference_filter_report.md",
+    "stage12_filter_metrics": "/home/asus/SEDD-TakeHome/outputs/stage12_preference_filter/metrics/stage12_preference_filter_metrics.json",
+    "stage13_pref_train_report": "/home/asus/SEDD-TakeHome/outputs/stage13_preference_self_train/reports/stage13_preference_self_train_report.md",
+    "stage13_pref_train_metrics": "/home/asus/SEDD-TakeHome/outputs/stage13_preference_self_train/metrics/stage13_preference_self_train_metrics.json",
+    "stage14_post_pref_report": "/home/asus/SEDD-TakeHome/outputs/stage14_post_preference_eval/reports/stage14_post_preference_eval_report.md",
+    "stage14_post_pref_metrics": "/home/asus/SEDD-TakeHome/outputs/stage14_post_preference_eval/metrics/stage14_post_preference_eval_metrics.json"
+  }
+}

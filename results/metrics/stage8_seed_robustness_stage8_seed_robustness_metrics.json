@@ -1,0 +1,508 @@
+{
+  "created_at": "2026-07-06T16:06:42",
+  "stage": "stage8_seed_robustness",
+  "samples": [
+    {
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/raw_samples/domain_sft_v2_120_conditional_seed0.txt",
+      "model": "domain_sft_v2_120",
+      "mode": "conditional",
+      "seed": 0,
+      "words": 707,
+      "domain_hits": 35,
+      "topic_hits": 16,
+      "off_topic_hits": 0,
+      "repetition_ratio": 0.47100424328147106,
+      "symbol_ratio": 0.018995356690586745,
+      "sentence_marks": 32,
+      "diagnostic_score": 184.13997156816328,
+      "preview": "Score entropy is associated with maximum resolution, i.e. the effort to simulate cubesade modules), this requires a suitable algorithm to achieve a feature hexanexample when constraints are good\n\ne.g. Bay Bay.\n\nLoading system\n\nYou will find and finish up the LocalVariance component available in the section.\n\nValues entropy kernel using the overall noise scatter(r) distribution function to maintain maximum aliasing and polarization band(r suppression to minimize the maximum Khradiological signatu"
+    },
+    {
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/raw_samples/domain_sft_v2_120_conditional_seed1.txt",
+      "model": "domain_sft_v2_120",
+      "mode": "conditional",
+      "seed": 1,
+      "words": 772,
+      "domain_hits": 27,
+      "topic_hits": 10,
+      "off_topic_hits": 1,
+      "repetition_ratio": 0.5310880829015544,
+      "symbol_ratio": 0.015028432168968318,
+      "sentence_marks": 47,
+      "diagnostic_score": 115.57504114351616,
+      "preview": "Score entropy is related to h L time. Calculation of measurements of more than two k m in the context of the particle scattering, occurs when the movement of the wave is slowed. EEG averages the measurements directly on the X-ray detector, give better performance and predicts that the behavior is affected by the various events being be measured as shown.\n\nLarge percentage number of measurement parameters depending on measurement time and presence of polarization and momentum in uncertainty depen"
+    },
+    {
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/raw_samples/domain_sft_v2_120_conditional_seed2.txt",
+      "model": "domain_sft_v2_120",
+      "mode": "conditional",
+      "seed": 2,
+      "words": 707,
+      "domain_hits": 43,
+      "topic_hits": 5,
+      "off_topic_hits": 0,
+      "repetition_ratio": 0.4823196605374823,
+      "symbol_ratio": 0.014188903007200339,
+      "sentence_marks": 54,
+      "diagnostic_score": 141.7990036705613,
+      "preview": "Score entropy is estimated as summer entropy of regionhole-space states of links-angle networks that are sampled by the-lando torus recovers and the function. pert. time is used to produce the corresponding index (for nose-stereo invert data (which are aligned between connections). Then, the macro.boronous.parabinary range.glare is the local dependence on wherethe state is. This dependence on this term describes the available network that signal the dimer of sterases.exquered to mathematically e"
+    },
+    {
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/raw_samples/domain_sft_v2_120_conditional_seed3.txt",
+      "model": "domain_sft_v2_120",
+      "mode": "conditional",
+      "seed": 3,
+      "words": 762,
+      "domain_hits": 17,
+      "topic_hits": 4,
+      "off_topic_hits": 0,
+      "repetition_ratio": 0.47506561679790027,
+      "symbol_ratio": 0.017960363336085878,
+      "sentence_marks": 46,
+      "diagnostic_score": 57.99343452733148,
+      "preview": "Score entropy is evaluated simply by using over time computation. We are instead applying smoothing rate, variance, observations, measuring energy-throughtones and the real times models (). The probability of the increasing the thermal oscillation rate (sample-time) by the optimal protocol for changing the BPV coefficient is shown. Figure 5B shows the hierarchical width of the main turbulent lines`s time despite the fact that the MS size of the filters pipelines stacks 16 times larger than the l"
+    },
+    {
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/raw_samples/domain_sft_v2_120_conditional_seed4.txt",
+      "model": "domain_sft_v2_120",
+      "mode": "conditional",
+      "seed": 4,
+      "words": 785,
+      "domain_hits": 28,
+      "topic_hits": 2,
+      "off_topic_hits": 0,
+      "repetition_ratio": 0.4942675159235669,
+      "symbol_ratio": 0.014481707317073171,
+      "sentence_marks": 41,
+      "diagnostic_score": 78.25110202734194,
+      "preview": "Score entropy is directly determined by the coefficient e attributed to S-f ) and p of the P inequality . Thus, the benefit of the best-model strategy in Q is the intuitive integration in which a connection \u03a6re imposed depend upon the sensitivity to prediction to substitusability between the associated coupling power. To effectively convert the of E , the red lines (P >F) is a overall probability computed and estimated by the long-range coefficient of correlation for function E on a \u2018partial\u2019 pa"
+    },
+    {
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/raw_samples/domain_sft_v2_120_unconditional_seed0.txt",
+      "model": "domain_sft_v2_120",
+      "mode": "unconditional",
+      "seed": 0,
+      "words": 778,
+      "domain_hits": 0,
+      "topic_hits": 0,
+      "off_topic_hits": 4,
+      "repetition_ratio": 0.4665809768637532,
+      "symbol_ratio": 0.02189630241685602,
+      "sentence_marks": 41,
+      "diagnostic_score": -40.76251454345886,
+      "preview": "with staff, and a maximum of 10 spectators are required for the event to be held on a regular weekend. The\n\nwas joined a feature by Philippe Gallogue and 18 people to visit 100 restaurants from 12 a.m. Monday to Friday.\n\nYou pop in at 9 a.m. the Vanderbilt Biolog exhibit and watch its unique rotating imaging mirrors in its counter at: the 3pm kick-off from Nov. 18-31.\n\nVanderbilt logo: Khradve \u00ae\n\n partially increase Leader Bisson,\ufffdBiotechnology terrorists want to be the sexy genos.''<|endoftext|"
+    },
+    {
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/raw_samples/domain_sft_v2_120_unconditional_seed1.txt",
+      "model": "domain_sft_v2_120",
+      "mode": "unconditional",
+      "seed": 1,
+      "words": 731,
+      "domain_hits": 0,
+      "topic_hits": 0,
+      "off_topic_hits": 14,
+      "repetition_ratio": 0.4281805745554036,
+      "symbol_ratio": 0.017689451845381086,
+      "sentence_marks": 54,
+      "diagnostic_score": -98.88725666958149,
+      "preview": "was illegal, frisk will happen, readily but will not eventually happen in the city. Its police are already cut off relief calls, and already, the work rate has been slowed.\n\nThe police notes on the service, scroll down, say that \"information and resources the robot is distributing, which as authorized by departmental discretion, include \"convert rations, littering, taxes, transportation and presence.\"\n\nEarlier in 2013 Mayor Zimmer said he would put his mayoral energy and smarts at the drawing pa"
+    },
+    {
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/raw_samples/domain_sft_v2_120_unconditional_seed2.txt",
+      "model": "domain_sft_v2_120",
+      "mode": "unconditional",
+      "seed": 2,
+      "words": 693,
+      "domain_hits": 0,
+      "topic_hits": 0,
+      "off_topic_hits": 2,
+      "repetition_ratio": 0.38383838383838387,
+      "symbol_ratio": 0.023374218930803055,
+      "sentence_marks": 43,
+      "diagnostic_score": -25.09082493530538,
+      "preview": "Centre for Nuclear Associals, and provided PNAS and CYP News label links for the demonstration project.\n\nDr Borlando Gellatto and Prof DeBelsen\u2019s C laboratory partner Davano participated in the program, which consisted in joint demonstration\n\nThe co-explan was released at www.boringgate.org.\n\n the data received during a press conference on 6:30 p.m. on June 6 was recorded at the Nus U State College of Vinovo. Of the 100 data scientists who participated in the meetings, 31 citizen scientists part"
+    },
+    {
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/raw_samples/domain_sft_v2_120_unconditional_seed3.txt",
+      "model": "domain_sft_v2_120",
+      "mode": "unconditional",
+      "seed": 3,
+      "words": 792,
+      "domain_hits": 6,
+      "topic_hits": 2,
+      "off_topic_hits": 0,
+      "repetition_ratio": 0.4747474747474747,
+      "symbol_ratio": 0.017295929128875766,
+      "sentence_marks": 48,
+      "diagnostic_score": 13.03100611685299,
+      "preview": "the they were missing thin on returning partner. They took Du Peterson instead of a running back, Cot, and finished allowing nine scores on two opportunities on Saturday.\n\nThe rest of the 7 the Seahawks read the script (full-time) and the odds were now 191-198. When the play was over, focus on the easy touchdown in the end section. Theirs time denial analytics is that Sherman and Cooper had targeted one other cornerback 16 times so On the multiple interventions during that effort, there was reas"
+    },
+    {
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/raw_samples/domain_sft_v2_120_unconditional_seed4.txt",
+      "model": "domain_sft_v2_120",
+      "mode": "unconditional",
+      "seed": 4,
+      "words": 810,
+      "domain_hits": 5,
+      "topic_hits": 1,
+      "off_topic_hits": 0,
+      "repetition_ratio": 0.42592592592592593,
+      "symbol_ratio": 0.017763423496164714,
+      "sentence_marks": 39,
+      "diagnostic_score": 6.211613510967567,
+      "preview": "think there was war\u2019. And behind the misunderstanding, is the perception that in Downing Street, in my opinion, the political party which best served most badly in government is, historically the poor and established connection between England and Downing Street.\n\nAdvertisements\n\nAdvertisements<|endoftext|>Peter defends changing the executive power. \u2013\n\nUnder common custom, a husband or wife can be punished for acquiring a published will from the promotion of a journalist. Indeed this has stood f"
+    },
+    {
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/raw_samples/domain_sft_v2_240_conditional_seed0.txt",
+      "model": "domain_sft_v2_240",
+      "mode": "conditional",
+      "seed": 0,
+      "words": 714,
+      "domain_hits": 32,
+      "topic_hits": 11,
+      "off_topic_hits": 0,
+      "repetition_ratio": 0.4509803921568627,
+      "symbol_ratio": 0.016493585827733658,
+      "sentence_marks": 37,
+      "diagnostic_score": 146.12860684897052,
+      "preview": "Score entropy is good for maximum resolution, i.e. the effort to a jade modules or best shrinkregression algorithm can achieve a feature those subtimesample, constraints are good\n\ne.g. Bay Bay.\n\nLoading system\n\nYou should find and translate the GaussianVariance component to optimize the optimization of its unique probability functions. Also its overall probability scatter(r) distribution function should maintain a useful coupling between polarization angles. Noise suppression information minimiz"
+    },
+    {
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/raw_samples/domain_sft_v2_240_conditional_seed1.txt",
+      "model": "domain_sft_v2_240",
+      "mode": "conditional",
+      "seed": 1,
+      "words": 769,
+      "domain_hits": 54,
+      "topic_hits": 23,
+      "off_topic_hits": 1,
+      "repetition_ratio": 0.5149544863459038,
+      "symbol_ratio": 0.01591137965760322,
+      "sentence_marks": 49,
+      "diagnostic_score": 275.2701498264182,
+      "preview": "Score entropy is related to h L time , for outcome through i/dt. The phase m, the context of variance invalidity, occurs when the duration of the event is slowed and on averages, linearly on averages, r is also, a better control that predicts that the behavior is distributing towards the next events.\n\nLogistical analyses\n\nLarge percentage number of noise parameters change on measurement time\n\nFinally, consolidation momentum in sufficient volume for noise level. To evaluate the power of a distrib"
+    },
+    {
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/raw_samples/domain_sft_v2_240_conditional_seed2.txt",
+      "model": "domain_sft_v2_240",
+      "mode": "conditional",
+      "seed": 2,
+      "words": 734,
+      "domain_hits": 52,
+      "topic_hits": 5,
+      "off_topic_hits": 0,
+      "repetition_ratio": 0.43051771117166215,
+      "symbol_ratio": 0.01382837658647471,
+      "sentence_marks": 51,
+      "diagnostic_score": 171.14270981674858,
+      "preview": "Score entropy is estimated as a single entropy of a coordinate-space. Pearson links-the factor intervals are sampled by the-lando torus recovers and descent function. pert. time is interpreted to produce the corresponding index (i.e. time) and agents (which are coimated in a coordinate space , i.borious. 25) intersection range, and gives coordinate an arbitrary depending on where the environment is. They depends on the joint coefficient of available inputs at pert. time, i.e.c. the data [28], i."
+    },
+    {
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/raw_samples/domain_sft_v2_240_conditional_seed3.txt",
+      "model": "domain_sft_v2_240",
+      "mode": "conditional",
+      "seed": 3,
+      "words": 763,
+      "domain_hits": 26,
+      "topic_hits": 6,
+      "off_topic_hits": 1,
+      "repetition_ratio": 0.4665792922673656,
+      "symbol_ratio": 0.01743955608402695,
+      "sentence_marks": 37,
+      "diagnostic_score": 91.3935473850276,
+      "preview": "Score entropy is evaluated simply by using over time computation results that are instead related to publication rate, variance, observations, and pre-throughput and the real times models (). The probability of the prediction can vary over language- (sample-time) by the optimal protocol = 0.5 b. The degree of event loss depends in the time measurements of the hot regions, as run time can in fact that the MS size for existence of pipelines stacks 16 times the rate distribution length achieved dur"
+    },
+    {
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/raw_samples/domain_sft_v2_240_conditional_seed4.txt",
+      "model": "domain_sft_v2_240",
+      "mode": "conditional",
+      "seed": 4,
+      "words": 775,
+      "domain_hits": 23,
+      "topic_hits": 3,
+      "off_topic_hits": 1,
+      "repetition_ratio": 0.4851612903225806,
+      "symbol_ratio": 0.015594157125937624,
+      "sentence_marks": 44,
+      "diagnostic_score": 63.62194643607606,
+      "preview": "Score entropy is implicitly captured by the matrix e attributed \u0394 S-f .\n\n satisfy the conditional inequality E ', the ratio of the bestizes of D in pairs is follows, with in latter a connection \u03a6re imposed. Since the conditional inequality prediction avoids substitusability selection the better coupling power. To effectively convert the of E , the red lines for mean (F) of a partition will also be estimated by the long-range forcing of the for function E on a \u2018partial\u2019 parameter from which is tr"
+    },
+    {
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/raw_samples/domain_sft_v2_240_unconditional_seed0.txt",
+      "model": "domain_sft_v2_240",
+      "mode": "unconditional",
+      "seed": 0,
+      "words": 724,
+      "domain_hits": 0,
+      "topic_hits": 0,
+      "off_topic_hits": 2,
+      "repetition_ratio": 0.4295580110497238,
+      "symbol_ratio": 0.020828859780974877,
+      "sentence_marks": 43,
+      "diagnostic_score": -27.05912058957169,
+      "preview": "with allotments for the maximum number of incidents. Google wants the founders to be identified on a specific app.\n\nThey also joined a feature by Philippe Gallogue, asking people to order 100 restaurants at 12 a.m. PT (1).\n\nYou tune in at 9 a.m. the Vanderbilt Bi Cannon Thursday and watch the unique event.<|endoftext|>The security counter gradually secured the 3-year-old from police in 18-week-old ISV mapping using three new astradiological precision recognition meant to increase spaderdisson, v"
+    },
+    {
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/raw_samples/domain_sft_v2_240_unconditional_seed1.txt",
+      "model": "domain_sft_v2_240",
+      "mode": "unconditional",
+      "seed": 1,
+      "words": 712,
+      "domain_hits": 0,
+      "topic_hits": 0,
+      "off_topic_hits": 10,
+      "repetition_ratio": 0.3778089887640449,
+      "symbol_ratio": 0.019436558200480455,
+      "sentence_marks": 49,
+      "diagnostic_score": -72.68168403139883,
+      "preview": "was illegal, frisk will happen, readily but will not inevitably happen in the city. Its police are already cutting off relief calls, Stanton said, as work growth has already slowed.\n\nThe police text on the page, scroll down, say, \"Transcop on the robot is distributing tax cuts as authorized by departmental discretion over nonpartisan pervert rations, fair use, taxes, transportation and presence.\"\n\nEarlier in 2013 Mayor Zimmer said he would name his mayoral opponent, saying he was perhaps drawing"
+    },
+    {
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/raw_samples/domain_sft_v2_240_unconditional_seed2.txt",
+      "model": "domain_sft_v2_240",
+      "mode": "unconditional",
+      "seed": 2,
+      "words": 692,
+      "domain_hits": 1,
+      "topic_hits": 0,
+      "off_topic_hits": 0,
+      "repetition_ratio": 0.3930635838150289,
+      "symbol_ratio": 0.02454954954954955,
+      "sentence_marks": 36,
+      "diagnostic_score": -10.547095505910535,
+      "preview": "Centre for the Monitoring of Biological and Functional Environment (SENS Environment News Network).Details of the project are inspired by Slollando iSE, and creation of the organization\u2019s office with partner Davija Jonsby, CDEU, in 2008.\n\nThe research dataset can be found online at www.borlandgate.dk.\n\n2017\n\nThe project includes areas on Social Development and Environment. They were awarded a joint Dyperist\u2019s Fund from the National Foundation for Education Science and Education for scientists wh"
+    },
+    {
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/raw_samples/domain_sft_v2_240_unconditional_seed3.txt",
+      "model": "domain_sft_v2_240",
+      "mode": "unconditional",
+      "seed": 3,
+      "words": 802,
+      "domain_hits": 16,
+      "topic_hits": 2,
+      "off_topic_hits": 0,
+      "repetition_ratio": 0.47381546134663344,
+      "symbol_ratio": 0.015778688524590165,
+      "sentence_marks": 51,
+      "diagnostic_score": 43.12605014104084,
+      "preview": "the they were to simply on defensive partner. They would pass Peterson instead of a running back, thus, the ball would be very quickly in the end zone.\n\nThe rest of the 704 Seahawks read the script (real-time) and the odds were now 191-198. When the play was over,ward on the easy sideline was the hot sauce\u2019s time. We know that Sherman would have been targeted in the end 16 times so On playing multiple interventions during that effort, we might have to ask the question about what the Seahawks did"
+    },
+    {
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage8_seed_robustness/raw_samples/domain_sft_v2_240_unconditional_seed4.txt",
+      "model": "domain_sft_v2_240",
+      "mode": "unconditional",
+      "seed": 4,
+      "words": 777,
+      "domain_hits": 3,
+      "topic_hits": 1,
+      "off_topic_hits": 0,
+      "repetition_ratio": 0.38095238095238093,
+      "symbol_ratio": 0.01998800719568259,
+      "sentence_marks": 40,
+      "diagnostic_score": 2.157562605293967,
+      "preview": "not the right call\u2019. And behind the misunderstanding, is the idea that under any association, it isn\u2019 the global party which best sings badly in what is, historically the poor and established connection between England and Downing Street. The mine\u2026..\n\nAdvertisements<|endoftext|><|endoftext|>Stop changing the British power game.\n\nUnder the old saw a husband or wife must be punished if they think he will obstruct the promotion of a journalist. Indeed it has stood for years as having a \u2018hell yes\u2019. "
+    }
+  ],
+  "aggregates": {
+    "domain_sft_v2_120::conditional": {
+      "words": {
+        "mean": 746.6,
+        "std": 33.145738790981866,
+        "min": 707.0,
+        "max": 785.0
+      },
+      "domain_hits": {
+        "mean": 30.0,
+        "std": 8.67179335547152,
+        "min": 17.0,
+        "max": 43.0
+      },
+      "topic_hits": {
+        "mean": 7.4,
+        "std": 5.043808085167397,
+        "min": 2.0,
+        "max": 16.0
+      },
+      "off_topic_hits": {
+        "mean": 0.2,
+        "std": 0.4,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "repetition_ratio": {
+        "mean": 0.490749023888395,
+        "std": 0.021663329633055832,
+        "min": 0.47100424328147106,
+        "max": 0.5310880829015544
+      },
+      "symbol_ratio": {
+        "mean": 0.01613095250398289,
+        "std": 0.001962583621681803,
+        "min": 0.014188903007200339,
+        "max": 0.018995356690586745
+      },
+      "sentence_marks": {
+        "mean": 44.0,
+        "std": 7.293833011524188,
+        "min": 32.0,
+        "max": 54.0
+      },
+      "diagnostic_score": {
+        "mean": 115.55171058738283,
+        "std": 44.93898313231229,
+        "min": 57.99343452733148,
+        "max": 184.13997156816328
+      }
+    },
+    "domain_sft_v2_120::unconditional": {
+      "words": {
+        "mean": 760.8,
+        "std": 42.83643309147016,
+        "min": 693.0,
+        "max": 810.0
+      },
+      "domain_hits": {
+        "mean": 2.2,
+        "std": 2.7129319932501073,
+        "min": 0.0,
+        "max": 6.0
+      },
+      "topic_hits": {
+        "mean": 0.6,
+        "std": 0.8,
+        "min": 0.0,
+        "max": 2.0
+      },
+      "off_topic_hits": {
+        "mean": 4.0,
+        "std": 5.215361924162119,
+        "min": 0.0,
+        "max": 14.0
+      },
+      "repetition_ratio": {
+        "mean": 0.43585466718618826,
+        "std": 0.032618773491469764,
+        "min": 0.38383838383838387,
+        "max": 0.4747474747474747
+      },
+      "symbol_ratio": {
+        "mean": 0.01960386516361613,
+        "std": 0.0025238703894836924,
+        "min": 0.017295929128875766,
+        "max": 0.023374218930803055
+      },
+      "sentence_marks": {
+        "mean": 45.0,
+        "std": 5.403702434442518,
+        "min": 39.0,
+        "max": 54.0
+      },
+      "diagnostic_score": {
+        "mean": -29.099595304105037,
+        "std": 40.11054885685102,
+        "min": -98.88725666958149,
+        "max": 13.03100611685299
+      }
+    },
+    "domain_sft_v2_240::conditional": {
+      "words": {
+        "mean": 751.0,
+        "std": 23.246505113672463,
+        "min": 714.0,
+        "max": 775.0
+      },
+      "domain_hits": {
+        "mean": 37.4,
+        "std": 13.078226179417452,
+        "min": 23.0,
+        "max": 54.0
+      },
+      "topic_hits": {
+        "mean": 9.6,
+        "std": 7.2,
+        "min": 3.0,
+        "max": 23.0
+      },
+      "off_topic_hits": {
+        "mean": 0.6,
+        "std": 0.4898979485566356,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "repetition_ratio": {
+        "mean": 0.46963863445287496,
+        "std": 0.028922017552721002,
+        "min": 0.43051771117166215,
+        "max": 0.5149544863459038
+      },
+      "symbol_ratio": {
+        "mean": 0.015853411056355234,
+        "std": 0.0011913872040683537,
+        "min": 0.01382837658647471,
+        "max": 0.01743955608402695
+      },
+      "sentence_marks": {
+        "mean": 43.6,
+        "std": 5.851495535331118,
+        "min": 37.0,
+        "max": 51.0
+      },
+      "diagnostic_score": {
+        "mean": 149.51139206264818,
+        "std": 73.5517546192873,
+        "min": 63.62194643607606,
+        "max": 275.2701498264182
+      }
+    },
+    "domain_sft_v2_240::unconditional": {
+      "words": {
+        "mean": 741.4,
+        "std": 41.34537459015216,
+        "min": 692.0,
+        "max": 802.0
+      },
+      "domain_hits": {
+        "mean": 4.0,
+        "std": 6.099180272790763,
+        "min": 0.0,
+        "max": 16.0
+      },
+      "topic_hits": {
+        "mean": 0.6,
+        "std": 0.8,
+        "min": 0.0,
+        "max": 2.0
+      },
+      "off_topic_hits": {
+        "mean": 2.4,
+        "std": 3.878143885933063,
+        "min": 0.0,
+        "max": 10.0
+      },
+      "repetition_ratio": {
+        "mean": 0.4110396851855624,
+        "std": 0.03637689306853716,
+        "min": 0.3778089887640449,
+        "max": 0.47381546134663344
+      },
+      "symbol_ratio": {
+        "mean": 0.020116332650255527,
+        "std": 0.0028090861244887033,
+        "min": 0.015778688524590165,
+        "max": 0.02454954954954955
+      },
+      "sentence_marks": {
+        "mean": 43.8,
+        "std": 5.5641710972974225,
+        "min": 36.0,
+        "max": 51.0
+      },
+      "diagnostic_score": {
+        "mean": -13.00085747610925,
+        "std": 37.80334436508146,
+        "min": -72.68168403139883,
+        "max": 43.12605014104084
+      }
+    }
+  }
+}

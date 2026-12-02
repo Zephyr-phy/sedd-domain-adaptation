@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-07-06T17:00:34",
+  "num_raw_candidates": 65,
+  "num_usable_candidates": 65,
+  "num_preference_pairs": 64,
+  "num_train_pairs": 57,
+  "num_dev_pairs": 7,
+  "prompt": "Score entropy is",
+  "suffix": "for discrete diffusion models.",
+  "chosen_model_counts": {
+    "domain_sft_v2_120": 42,
+    "domain_sft_v2_240": 22
+  },
+  "score_margin_summary": {
+    "mean": 311.51542603235896,
+    "median": 304.86323556467266,
+    "min": 267.26010740194806,
+    "max": 379.1417985686174
+  },
+  "paths": {
+    "all_pairs": "/home/asus/SEDD-TakeHome/outputs/stage11_preference_pairs/data/preference_pairs.jsonl",
+    "train_pairs": "/home/asus/SEDD-TakeHome/outputs/stage11_preference_pairs/data/preference_pairs_train.jsonl",
+    "dev_pairs": "/home/asus/SEDD-TakeHome/outputs/stage11_preference_pairs/data/preference_pairs_dev.jsonl",
+    "preview_csv": "/home/asus/SEDD-TakeHome/outputs/stage11_preference_pairs/data/preference_pairs_preview.csv"
+  }
+}

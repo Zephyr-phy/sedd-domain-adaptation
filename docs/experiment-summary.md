@@ -1,35 +1,34 @@
-# Experiment summary
+# Experiment summary and evidence guide
 
-## Research question
+## Question and approach
 
-Can small-scale domain supervised fine-tuning improve a pretrained Score-Entropy Discrete Diffusion model on held-out domain text, and do reward-guided selection or a preference-contrastive proxy help further?
+The project asks whether a small, synthetic technical-text corpus can adapt a pretrained SEDD checkpoint, and whether reward-guided ranking or a preference-contrastive proxy improves downstream behaviour. The recovered ZIP includes training code, stage reports, metrics, and sample outputs. The model checkpoints themselves were deliberately omitted from that HR submission package.
 
-## Workflow described in the source report
+## Reported findings
 
-The author reports baseline sampling, a mini fine-tuning run, domain supervised fine-tuning at 120/180/240/300 steps, seed checks, reward-guided candidate ranking, weakly supervised preference pairs, a DPO-style proxy, and a subsequent unified evaluation. This summary reports the source document's conclusions; scripts and raw logs were absent from the supplied project directory.
+| Evaluation protocol | Model | Mean held-out loss | Standard deviation |
+| --- | --- | ---: | ---: |
+| Earlier seeded ablation | Baseline SEDD small | 987.47 | — |
+| Earlier seeded ablation | Domain-SFT 240 | 234.75 | — |
+| Later unified retest | Domain-SFT 240 | 58.2 | 35.0 |
+| Later unified retest | DPO proxy | 108.7 | 49.0 |
 
-## Selected reported results
+The two protocols use different evaluation pipelines; values across them are **not directly comparable**. In the earlier ablation, the 120-step model had lower loss than 240-step (232.64 versus 234.75). The 240-step model was selected after considering later diagnostics and robustness, not because it won every metric. Refer to the source reports and JSON files before citing individual numbers.
 
-| Unified retest model | Mean held-out loss | Standard deviation |
-| --- | ---: | ---: |
-| Domain-SFT 240 | 58.2 | 35.0 |
-| 180 seed1801 | 77.9 | 71.4 |
-| 180 seed1805 | 81.0 | 43.6 |
-| Domain-SFT 300 | 94.9 | 36.7 |
-| DPO-proxy | 108.7 | 49.0 |
+The Stage 16B report gives a mean chosen loss reduction from 37.83 to 6.06 and an increase in rejected-minus-chosen loss gap from 5.56 to 45.39. The labels came from a hand-designed reward. The Stage 17 evaluation and later report did not establish better human-readable generation for the proxy model.
 
-The report also gives earlier, non-unified figures (baseline 987.5, mini-SFT 287.8, Domain-SFT 240 244.3, DPO-proxy 234.6). Because the evaluation pipeline changed, those figures should not be put on the same scale as the unified retest. The earlier numbers are retained only as historical context.
+## Evidence map
 
-The report says the DPO-style proxy reduced chosen loss from 37.8 to 6.1 and increased the rejected-minus-chosen gap from 5.6 to 45.4. Its generation diagnostic was weaker than the selected 240-step model. The preference labels came from a hand-written reward and were not human preferences.
+- `results/metrics/domain_sft_v2_steps240_train_log.jsonl`: selected fine-tuning log.
+- `results/metrics/stage8*` to `stage17*`: seed, reward, preference, and DPO proxy metrics.
+- `results/reports/`: accompanying stage narratives and caveats.
+- `results/samples/`: selected generated candidates, including visibly imperfect text.
+- `src/`: selected implementation files. Stage 11 pair generation and Stage 14 evaluation drivers are missing from the ZIP; their outputs and reports are included.
 
-## Interpretation and limits
+## Interpretation
 
-Lower held-out loss does not establish readable or useful generated text. The source report identifies overfitting to domain terms, seed sensitivity, inconsistent early evaluation protocols, and an overly optimistic automatic readability proxy. The preferred next validation step is blinded human assessment of coherence, relevance, and fluency on representative samples.
-
-## Reproducibility inventory
-
-Present in the supplied material: a narrative technical report, presentation, paper PDF, upstream official repository snapshot, and a setup README. Absent or empty: author training/evaluation scripts, dataset files, saved checkpoints, generated samples, training log, and loss curve. The upstream snapshot and paper are excluded from this repository; use the linked original publication and codebase instead.
+This is a small-data research exercise. Its generated text can be incoherent despite lower loss. Reward functions may select keyword-heavy or superficially on-topic text, and automatic readability proxies may be optimistic. A stronger claim about generation would require checkpoint access, a unified retest, and blinded human ratings of coherence, relevance, and fluency.
 
 ## References
 
-Lou, A., Meng, C., and Ermon, S. *Discrete Diffusion Modeling by Estimating the Ratios of the Data Distribution*. ICML 2024, arXiv:2310.16834. Official code: https://github.com/louaaron/Score-Entropy-Discrete-Diffusion.
+Lou, A., Meng, C., and Ermon, S. *Discrete Diffusion Modeling by Estimating the Ratios of the Data Distribution*. ICML 2024, arXiv:2310.16834. [Official code](https://github.com/louaaron/Score-Entropy-Discrete-Diffusion).

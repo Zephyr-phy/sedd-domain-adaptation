@@ -1,27 +1,31 @@
-# SEDD domain adaptation: research report and presentation
+# SEDD domain adaptation and preference-guided experiments
 
-This repository presents a small-scale study of domain adaptation for Score-Entropy Discrete Diffusion (SEDD), based on the ICML 2024 paper *Discrete Diffusion Modeling by Estimating the Ratios of the Data Distribution*. It contains the author's technical report and presentation, plus a concise account of the findings and limits.
+Research code and selected evidence for a small-scale adaptation of Score-Entropy Discrete Diffusion (SEDD) to technical text. The work covers supervised fine-tuning, step and seed ablations, reward-guided selection, weak preference pairs, and an exploratory DPO-style proxy objective.
 
-> **Reproducibility status:** This is currently a **research-documentation release**, not a runnable reproduction. The available local project directory contains the paper authors' upstream code and empty placeholders for the author's training scripts, logs, sample outputs, and loss curve. Those placeholders are intentionally excluded. The report describes experiments, but the underlying checkpoints, datasets, and command history were not present in the supplied source directory. Results below should therefore be read as *reported*, not independently verified by this repository.
+This repository was reconstructed from the author's July 2026 `SEDD_HR_Clean_Submission.zip`. It supersedes the initial documentation-only release. The source ZIP and the other local project folder were not modified.
 
-## Reported findings
+## Main finding
 
-- A 240-step domain supervised fine-tuning checkpoint was selected as the primary model after a unified retest. Its reported mean held-out loss was **58.2** (standard deviation **35.0**) under that retest protocol.
-- The report also contains older loss figures, including a baseline near **987.5** and 240-step fine-tuning near **244.3**. These came from a different evaluation pipeline and must **not** be compared directly with the unified retest numbers.
-- A DPO-style preference proxy distinguished reward-selected pairs, but conditional generation diagnostics were weaker than for the selected supervised model. It was an exploratory objective, not full RL or evidence of improved human readability.
+The project selected `domain_sft_v2_240` as its stable checkpoint. The DPO-style proxy separated reward-selected chosen/rejected examples during training, but its generation diagnostic did not justify replacing the selected supervised model. The reward labels are heuristic rather than human preferences, and the proxy is not full reinforcement learning.
 
-See [experiment summary](docs/experiment-summary.md) for the method, figures, and interpretation. The original Chinese [technical report](docs/technical-report-zh.docx) and [presentation](docs/presentation-zh.pptx) provide the detailed source narrative.
+The [experiment summary](docs/experiment-summary.md) distinguishes historical evaluation numbers from a later unified retest. The [original project report](docs/project-report.md) and [selected metrics](results/metrics/) retain the detailed evidence.
 
-## Repository map
+## Repository contents
 
-- `docs/experiment-summary.md`: English overview and evidence caveats.
-- `docs/technical-report-zh.docx`: original Chinese report.
-- `docs/presentation-zh.pptx`: original Chinese presentation.
+| Location | Contents |
+| --- | --- |
+| `src/` | 13 non-empty project scripts recovered from the submission ZIP |
+| `results/metrics/` | 13 machine-readable metric and training-log files |
+| `results/reports/` | 13 stage reports and previews |
+| `results/samples/` | 3 selected generated-sample files |
+| `docs/` | project report, notes, experiment summary, and original Chinese presentation/report |
 
-## Upstream and attribution
+The upstream SEDD implementation is [maintained by the paper authors](https://github.com/louaaron/Score-Entropy-Discrete-Diffusion) and is linked rather than copied. `run_sample.py` and `run_sample_cond.py` in the ZIP match upstream-style entry points and are excluded to keep authorship clear.
 
-The model architecture and reference implementation belong to the [SEDD paper authors](https://github.com/louaaron/Score-Entropy-Discrete-Diffusion). Their repository is linked rather than copied here, so the distinction between upstream software and this project's research work is clear. The report and presentation are by Zephyr Huang. Contact the author for reuse permissions.
+## Reproduction status
 
-## Completing a runnable release
+The recovered package supports **code review and evidence review**. It is not a one-command replay of every stage: model weights, the full raw dataset/output tree, and the Stage 11 and Stage 14 driver scripts are absent from the submission ZIP. Some scripts assume a Linux project root at `~/SEDD-TakeHome` and imports from the upstream SEDD checkout. See [reproduction guide](docs/reproduce.md) for the parts that can be rerun and the remaining requirements. No result is claimed as independently rerun in this repository.
 
-To make the experiments reproducible, the author's actual preprocessing and training scripts, dependency lockfile, dataset description or releasable sample, configuration files, random seeds, checkpoint provenance, and machine-readable evaluation outputs must be added. Until then, this repository makes no claim that a reader can regenerate the reported scores.
+## Attribution
+
+Project scripts, reports, and selected evidence: Zephyr Huang. SEDD model architecture and upstream reference code: Lou, Meng, and Ermon, *Discrete Diffusion Modeling by Estimating the Ratios of the Data Distribution*, ICML 2024. Contact the respective authors for reuse permissions; this repository does not declare a new licence for upstream code or model weights.

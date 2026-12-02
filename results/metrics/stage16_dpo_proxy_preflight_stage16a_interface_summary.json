@@ -1,0 +1,994 @@
+{
+  "mini_sft.py": {
+    "exists": true,
+    "path": "/home/asus/SEDD-TakeHome/external/Score-Entropy-Discrete-Diffusion/mini_sft.py",
+    "function_defs": [
+      {
+        "line": 12,
+        "name": "build_tiny_sft_texts",
+        "text": "def build_tiny_sft_texts():"
+      },
+      {
+        "line": 66,
+        "name": "encode_fixed_length",
+        "text": "def encode_fixed_length(tokenizer, texts, seq_len):"
+      },
+      {
+        "line": 84,
+        "name": "main",
+        "text": "def main():"
+      }
+    ],
+    "class_defs": [],
+    "loss_mentions": [
+      {
+        "line": 9,
+        "text": "import losses"
+      },
+      {
+        "line": 117,
+        "text": "loss_fn = losses.get_loss_fn(noise, graph, train=True)"
+      },
+      {
+        "line": 118,
+        "text": "optimizer = torch.optim.AdamW(model.parameters(), lr=args.lr)"
+      },
+      {
+        "line": 126,
+        "text": "optimizer.zero_grad(set_to_none=True)"
+      },
+      {
+        "line": 128,
+        "text": "loss = loss_fn(model, batch).mean()"
+      },
+      {
+        "line": 130,
+        "text": "if not torch.isfinite(loss):"
+      },
+      {
+        "line": 131,
+        "text": "raise RuntimeError(f\"Non-finite loss at step {step}: {loss.item()}\")"
+      },
+      {
+        "line": 133,
+        "text": "loss.backward()"
+      },
+      {
+        "line": 135,
+        "text": "optimizer.step()"
+      },
+      {
+        "line": 139,
+        "text": "\"loss\": float(loss.detach().cpu()),"
+      }
+    ],
+    "model_forward": [
+      {
+        "line": 15,
+        "text": "\"instruction\": \"Explain score entropy in one sentence.\","
+      },
+      {
+        "line": 16,
+        "text": "\"answer\": \"Score entropy trains a discrete diffusion model to predict denoising scores over token transitions.\""
+      },
+      {
+        "line": 101,
+        "text": "model, graph, noise = load_model(args.model_path, device)"
+      }
+    ],
+    "tokenizer_encode": [
+      {
+        "line": 66,
+        "text": "def encode_fixed_length(tokenizer, texts, seq_len):"
+      },
+      {
+        "line": 68,
+        "text": "eos = tokenizer.eos_token_id"
+      },
+      {
+        "line": 71,
+        "text": "ids = tokenizer(text, return_attention_mask=False)[\"input_ids\"]"
+      },
+      {
+        "line": 74,
+        "text": "if len(ids) > seq_len:"
+      },
+      {
+        "line": 75,
+        "text": "ids = ids[:seq_len]"
+      },
+      {
+        "line": 77,
+        "text": "ids = ids + [eos] * (seq_len - len(ids))"
+      },
+      {
+        "line": 87,
+        "text": "parser.add_argument(\"--seq_len\", type=int, default=128)"
+      },
+      {
+        "line": 104,
+        "text": "print(\"Loading GPT-2 tokenizer...\")"
+      },
+      {
+        "line": 105,
+        "text": "tokenizer = GPT2TokenizerFast.from_pretrained(\"gpt2\")"
+      },
+      {
+        "line": 106,
+        "text": "tokenizer.pad_token = tokenizer.eos_token"
+      },
+      {
+        "line": 110,
+        "text": "input_ids = encode_fixed_length(tokenizer, texts, args.seq_len)"
+      },
+      {
+        "line": 112,
+        "text": "print(f\"Dataset examples: {len(input_ids)}\")"
+      },
+      {
+        "line": 113,
+        "text": "print(f\"Sequence length: {args.seq_len}\")"
+      },
+      {
+        "line": 123,
+        "text": "idx = torch.randint(0, input_ids.shape[0], (args.batch_size,))"
+      },
+      {
+        "line": 124,
+        "text": "batch = input_ids[idx].to(device)"
+      },
+      {
+        "line": 140,
+        "text": "\"seq_len\": args.seq_len,"
+      },
+      {
+        "line": 156,
+        "text": "\"seq_len\": args.seq_len,"
+      },
+      {
+        "line": 167,
+        "text": "tokenizer.save_pretrained(out_dir / \"tokenizer\")"
+      }
+    ]
+  },
+  "domain_sft_v2_ablation.py": {
+    "exists": true,
+    "path": "/home/asus/SEDD-TakeHome/external/Score-Entropy-Discrete-Diffusion/domain_sft_v2_ablation.py",
+    "function_defs": [
+      {
+        "line": 13,
+        "name": "build_domain_sft_texts",
+        "text": "def build_domain_sft_texts():"
+      },
+      {
+        "line": 51,
+        "name": "encode_fixed_length",
+        "text": "def encode_fixed_length(tokenizer, texts, seq_len):"
+      },
+      {
+        "line": 63,
+        "name": "save_model",
+        "text": "def save_model(model, tokenizer, out_dir):"
+      },
+      {
+        "line": 83,
+        "name": "main",
+        "text": "def main():"
+      }
+    ],
+    "class_defs": [],
+    "loss_mentions": [
+      {
+        "line": 10,
+        "text": "import losses"
+      },
+      {
+        "line": 20,
+        "text": "\"The SEDD model combines a transformer score network with a discrete noising graph and a score entropy loss.\","
+      },
+      {
+        "line": 24,
+        "text": "\"A lower evaluation loss on held out domain prompts suggests that the fine tuned model better matches the target technical distribution.\","
+      },
+      {
+        "line": 25,
+        "text": "\"Generation quality cannot be judged by loss alone, because fluent text may still drift away from the intended discrete diffusion topic.\","
+      },
+      {
+        "line": 30,
+        "text": "\"The model may overfit when the dataset is small and the training loss decreases without a clear improvement in generation coherence.\","
+      },
+      {
+        "line": 31,
+        "text": "\"A useful evaluation includes mean score entropy loss, minimum loss, maximum loss, domain keyword hits, repetition ratio, and symbol ratio.\","
+      },
+      {
+        "line": 41,
+        "text": "\"A good interview explanation should emphasize the engineering pipeline, the rollback design, and the reason why loss and generation metrics differ.\","
+      },
+      {
+        "line": 45,
+        "text": "\"Longer SFT runs should be evaluated carefully because lower loss may not always imply better semantic coherence.\","
+      },
+      {
+        "line": 125,
+        "text": "optimizer = torch.optim.AdamW(model.parameters(), lr=args.lr)"
+      },
+      {
+        "line": 126,
+        "text": "loss_fn = losses.get_loss_fn(noise, graph, train=True)"
+      },
+      {
+        "line": 134,
+        "text": "optimizer.zero_grad(set_to_none=True)"
+      },
+      {
+        "line": 135,
+        "text": "loss = loss_fn(model, batch)"
+      },
+      {
+        "line": 136,
+        "text": "loss = loss.mean()"
+      },
+      {
+        "line": 138,
+        "text": "if not torch.isfinite(loss):"
+      },
+      {
+        "line": 139,
+        "text": "print(f\"Non-finite loss at step {step}: {loss.item()}\")"
+      },
+      {
+        "line": 142,
+        "text": "loss.backward()"
+      },
+      {
+        "line": 144,
+        "text": "optimizer.step()"
+      },
+      {
+        "line": 148,
+        "text": "\"loss\": float(loss.item()),"
+      }
+    ],
+    "model_forward": [
+      {
+        "line": 20,
+        "text": "\"The SEDD model combines a transformer score network with a discrete noising graph and a score entropy loss.\","
+      },
+      {
+        "line": 23,
+        "text": "\"Domain supervised fine tuning adapts the model toward technical language about score entropy, discrete graphs, noising schedules, and denoising.\","
+      },
+      {
+        "line": 31,
+        "text": "\"A useful evaluation includes mean score entropy loss, minimum loss, maximum loss, domain keyword hits, repetition ratio, and symbol ratio.\","
+      },
+      {
+        "line": 34,
+        "text": "\"The score network predicts information about how probability mass should move over the discrete token graph.\","
+      },
+      {
+        "line": 63,
+        "text": "def save_model(model, tokenizer, out_dir):"
+      },
+      {
+        "line": 110,
+        "text": "model, graph, noise = load_model(args.base_model, device)"
+      },
+      {
+        "line": 161,
+        "text": "save_model(model, tokenizer, out_dir)"
+      }
+    ],
+    "tokenizer_encode": [
+      {
+        "line": 51,
+        "text": "def encode_fixed_length(tokenizer, texts, seq_len):"
+      },
+      {
+        "line": 52,
+        "text": "eos = tokenizer.eos_token_id"
+      },
+      {
+        "line": 53,
+        "text": "encoded = []"
+      },
+      {
+        "line": 55,
+        "text": "ids = tokenizer(text, add_special_tokens=False)[\"input_ids\"]"
+      },
+      {
+        "line": 56,
+        "text": "ids = ids[: seq_len - 1] + [eos]"
+      },
+      {
+        "line": 57,
+        "text": "if len(ids) < seq_len:"
+      },
+      {
+        "line": 58,
+        "text": "ids = ids + [eos] * (seq_len - len(ids))"
+      },
+      {
+        "line": 59,
+        "text": "encoded.append(ids)"
+      },
+      {
+        "line": 60,
+        "text": "return torch.tensor(encoded, dtype=torch.long)"
+      },
+      {
+        "line": 63,
+        "text": "def save_model(model, tokenizer, out_dir):"
+      },
+      {
+        "line": 66,
+        "text": "tok_dir = out_dir / \"tokenizer\""
+      },
+      {
+        "line": 72,
+        "text": "tokenizer.save_pretrained(str(tok_dir))"
+      },
+      {
+        "line": 88,
+        "text": "parser.add_argument(\"--seq_len\", type=int, default=128)"
+      },
+      {
+        "line": 113,
+        "text": "print(\"Loading GPT-2 tokenizer...\")"
+      },
+      {
+        "line": 114,
+        "text": "tokenizer = GPT2TokenizerFast.from_pretrained(\"gpt2\")"
+      },
+      {
+        "line": 117,
+        "text": "input_ids = encode_fixed_length(tokenizer, texts, args.seq_len)"
+      },
+      {
+        "line": 120,
+        "text": "print(\"Sequence length:\", args.seq_len)"
+      },
+      {
+        "line": 131,
+        "text": "idx = torch.randint(0, input_ids.shape[0], (args.batch_size,))"
+      },
+      {
+        "line": 132,
+        "text": "batch = input_ids[idx].to(device)"
+      },
+      {
+        "line": 149,
+        "text": "\"seq_len\": args.seq_len,"
+      },
+      {
+        "line": 161,
+        "text": "save_model(model, tokenizer, out_dir)"
+      },
+      {
+        "line": 168,
+        "text": "f\"- seq_len: `{args.seq_len}`\\n\""
+      }
+    ]
+  },
+  "eval_sft_loss.py": {
+    "exists": true,
+    "path": "/home/asus/SEDD-TakeHome/external/Score-Entropy-Discrete-Diffusion/eval_sft_loss.py",
+    "function_defs": [
+      {
+        "line": 13,
+        "name": "main",
+        "text": "def main():"
+      }
+    ],
+    "class_defs": [],
+    "loss_mentions": [
+      {
+        "line": 9,
+        "text": "import losses"
+      },
+      {
+        "line": 14,
+        "text": "parser = argparse.ArgumentParser(description=\"Evaluate average SEDD loss on tiny SFT data\")"
+      },
+      {
+        "line": 36,
+        "text": "loss_fn = losses.get_loss_fn(noise, graph, train=False)"
+      },
+      {
+        "line": 43,
+        "text": "loss = loss_fn(model, batch).mean()"
+      },
+      {
+        "line": 44,
+        "text": "values.append(float(loss.detach().cpu()))"
+      },
+      {
+        "line": 51,
+        "text": "\"mean_loss\": sum(values) / len(values),"
+      },
+      {
+        "line": 52,
+        "text": "\"min_loss\": min(values),"
+      },
+      {
+        "line": 53,
+        "text": "\"max_loss\": max(values),"
+      },
+      {
+        "line": 54,
+        "text": "\"loss_values\": values,"
+      }
+    ],
+    "model_forward": [
+      {
+        "line": 27,
+        "text": "model, graph, noise = load_model(model_path, device)"
+      }
+    ],
+    "tokenizer_encode": [
+      {
+        "line": 10,
+        "text": "from mini_sft import build_tiny_sft_texts, encode_fixed_length"
+      },
+      {
+        "line": 16,
+        "text": "parser.add_argument(\"--seq_len\", type=int, default=128)"
+      },
+      {
+        "line": 30,
+        "text": "tokenizer = GPT2TokenizerFast.from_pretrained(\"gpt2\")"
+      },
+      {
+        "line": 31,
+        "text": "tokenizer.pad_token = tokenizer.eos_token"
+      },
+      {
+        "line": 34,
+        "text": "input_ids = encode_fixed_length(tokenizer, texts, args.seq_len)"
+      },
+      {
+        "line": 41,
+        "text": "idx = torch.randint(0, input_ids.shape[0], (args.batch_size,))"
+      },
+      {
+        "line": 42,
+        "text": "batch = input_ids[idx].to(device)"
+      },
+      {
+        "line": 48,
+        "text": "\"seq_len\": args.seq_len,"
+      }
+    ]
+  },
+  "load_model.py": {
+    "exists": true,
+    "path": "/home/asus/SEDD-TakeHome/external/Score-Entropy-Discrete-Diffusion/load_model.py",
+    "function_defs": [
+      {
+        "line": 11,
+        "name": "load_model_hf",
+        "text": "def load_model_hf(dir, device):"
+      },
+      {
+        "line": 18,
+        "name": "load_model_local",
+        "text": "def load_model_local(root_dir, device):"
+      },
+      {
+        "line": 36,
+        "name": "load_model",
+        "text": "def load_model(root_dir, device):"
+      }
+    ],
+    "class_defs": [],
+    "loss_mentions": [],
+    "model_forward": [
+      {
+        "line": 12,
+        "text": "score_model = SEDD.from_pretrained(dir).to(device)"
+      },
+      {
+        "line": 13,
+        "text": "graph = graph_lib.get_graph(score_model.config, device)"
+      },
+      {
+        "line": 14,
+        "text": "noise = noise_lib.get_noise(score_model.config).to(device)"
+      },
+      {
+        "line": 15,
+        "text": "return score_model, graph, noise"
+      },
+      {
+        "line": 22,
+        "text": "score_model = SEDD(cfg).to(device)"
+      },
+      {
+        "line": 23,
+        "text": "ema = ExponentialMovingAverage(score_model.parameters(), decay=cfg.training.ema)"
+      },
+      {
+        "line": 28,
+        "text": "score_model.load_state_dict(loaded_state['model'])"
+      },
+      {
+        "line": 31,
+        "text": "ema.store(score_model.parameters())"
+      },
+      {
+        "line": 32,
+        "text": "ema.copy_to(score_model.parameters())"
+      },
+      {
+        "line": 33,
+        "text": "return score_model, graph, noise"
+      },
+      {
+        "line": 36,
+        "text": "def load_model(root_dir, device):"
+      }
+    ],
+    "tokenizer_encode": []
+  },
+  "losses.py": {
+    "exists": true,
+    "path": "/home/asus/SEDD-TakeHome/external/Score-Entropy-Discrete-Diffusion/losses.py",
+    "function_defs": [
+      {
+        "line": 9,
+        "name": "get_loss_fn",
+        "text": "def get_loss_fn(noise, graph, train, sampling_eps=1e-3, lv=False):"
+      },
+      {
+        "line": 11,
+        "name": "loss_fn",
+        "text": "def loss_fn(model, batch, cond=None, t=None, perturbed_batch=None):"
+      },
+      {
+        "line": 38,
+        "name": "get_optimizer",
+        "text": "def get_optimizer(config, params):"
+      },
+      {
+        "line": 52,
+        "name": "optimization_manager",
+        "text": "def optimization_manager(config):"
+      },
+      {
+        "line": 55,
+        "name": "optimize_fn",
+        "text": "def optimize_fn(optimizer,"
+      },
+      {
+        "line": 77,
+        "name": "get_step_fn",
+        "text": "def get_step_fn(noise, graph, train, optimize_fn, accum):"
+      },
+      {
+        "line": 83,
+        "name": "step_fn",
+        "text": "def step_fn(state, batch, cond=None):"
+      }
+    ],
+    "class_defs": [],
+    "loss_mentions": [
+      {
+        "line": 9,
+        "text": "def get_loss_fn(noise, graph, train, sampling_eps=1e-3, lv=False):"
+      },
+      {
+        "line": 11,
+        "text": "def loss_fn(model, batch, cond=None, t=None, perturbed_batch=None):"
+      },
+      {
+        "line": 29,
+        "text": "loss = graph.score_entropy(log_score, sigma[:, None], perturbed_batch, batch)"
+      },
+      {
+        "line": 31,
+        "text": "loss = (dsigma[:, None] * loss).sum(dim=-1)"
+      },
+      {
+        "line": 33,
+        "text": "return loss"
+      },
+      {
+        "line": 35,
+        "text": "return loss_fn"
+      },
+      {
+        "line": 38,
+        "text": "def get_optimizer(config, params):"
+      },
+      {
+        "line": 39,
+        "text": "if config.optim.optimizer == 'Adam':"
+      },
+      {
+        "line": 40,
+        "text": "optimizer = optim.Adam(params, lr=config.optim.lr, betas=(config.optim.beta1, config.optim.beta2), eps=config.optim.eps,"
+      },
+      {
+        "line": 42,
+        "text": "elif config.optim.optimizer == 'AdamW':"
+      },
+      {
+        "line": 43,
+        "text": "optimizer = optim.AdamW(params, lr=config.optim.lr, betas=(config.optim.beta1, config.optim.beta2), eps=config.optim.eps,"
+      },
+      {
+        "line": 47,
+        "text": "f'Optimizer {config.optim.optimizer} not supported yet!')"
+      },
+      {
+        "line": 49,
+        "text": "return optimizer"
+      },
+      {
+        "line": 55,
+        "text": "def optimize_fn(optimizer,"
+      },
+      {
+        "line": 63,
+        "text": "scaler.unscale_(optimizer)"
+      },
+      {
+        "line": 66,
+        "text": "for g in optimizer.param_groups:"
+      },
+      {
+        "line": 71,
+        "text": "scaler.step(optimizer)"
+      },
+      {
+        "line": 78,
+        "text": "loss_fn = get_loss_fn(noise, graph, train)"
+      },
+      {
+        "line": 81,
+        "text": "total_loss = 0"
+      },
+      {
+        "line": 85,
+        "text": "nonlocal total_loss"
+      },
+      {
+        "line": 90,
+        "text": "optimizer = state['optimizer']"
+      },
+      {
+        "line": 92,
+        "text": "loss = loss_fn(model, batch, cond=cond).mean() / accum"
+      },
+      {
+        "line": 94,
+        "text": "scaler.scale(loss).backward()"
+      },
+      {
+        "line": 97,
+        "text": "total_loss += loss.detach()"
+      },
+      {
+        "line": 102,
+        "text": "optimize_fn(optimizer, scaler, model.parameters(), step=state['step'])"
+      },
+      {
+        "line": 104,
+        "text": "optimizer.zero_grad()"
+      },
+      {
+        "line": 106,
+        "text": "loss = total_loss"
+      },
+      {
+        "line": 107,
+        "text": "total_loss = 0"
+      },
+      {
+        "line": 113,
+        "text": "loss = loss_fn(model, batch, cond=cond).mean()"
+      },
+      {
+        "line": 116,
+        "text": "return loss"
+      }
+    ],
+    "model_forward": [
+      {
+        "line": 27,
+        "text": "log_score_fn = mutils.get_score_fn(model, train=train, sampling=False)"
+      },
+      {
+        "line": 28,
+        "text": "log_score = log_score_fn(perturbed_batch, sigma)"
+      },
+      {
+        "line": 29,
+        "text": "loss = graph.score_entropy(log_score, sigma[:, None], perturbed_batch, batch)"
+      }
+    ],
+    "tokenizer_encode": []
+  },
+  "utils.py": {
+    "exists": true,
+    "path": "/home/asus/SEDD-TakeHome/external/Score-Entropy-Discrete-Diffusion/model/utils.py",
+    "function_defs": [
+      {
+        "line": 5,
+        "name": "get_model_fn",
+        "text": "def get_model_fn(model, train=False):"
+      },
+      {
+        "line": 17,
+        "name": "model_fn",
+        "text": "def model_fn(x, sigma):"
+      },
+      {
+        "line": 39,
+        "name": "get_score_fn",
+        "text": "def get_score_fn(model, train=False, sampling=False):"
+      },
+      {
+        "line": 45,
+        "name": "score_fn",
+        "text": "def score_fn(x, sigma):"
+      }
+    ],
+    "class_defs": [],
+    "loss_mentions": [
+      {
+        "line": 33,
+        "text": "# otherwise output the raw values (we handle mlm training in losses.py)"
+      }
+    ],
+    "model_forward": [
+      {
+        "line": 6,
+        "text": "\"\"\"Create a function to give the output of the score-based model."
+      },
+      {
+        "line": 9,
+        "text": "model: The score model."
+      },
+      {
+        "line": 18,
+        "text": "\"\"\"Compute the output of the score-based model."
+      },
+      {
+        "line": 34,
+        "text": "return model(x, sigma)"
+      },
+      {
+        "line": 39,
+        "text": "def get_score_fn(model, train=False, sampling=False):"
+      },
+      {
+        "line": 45,
+        "text": "def score_fn(x, sigma):"
+      },
+      {
+        "line": 47,
+        "text": "score = model_fn(x, sigma)"
+      },
+      {
+        "line": 50,
+        "text": "# when sampling return true score (not log used for training)"
+      },
+      {
+        "line": 51,
+        "text": "return score.exp()"
+      },
+      {
+        "line": 53,
+        "text": "return score"
+      },
+      {
+        "line": 55,
+        "text": "return score_fn"
+      }
+    ],
+    "tokenizer_encode": []
+  },
+  "transformer.py": {
+    "exists": true,
+    "path": "/home/asus/SEDD-TakeHome/external/Score-Entropy-Discrete-Diffusion/model/transformer.py",
+    "function_defs": [
+      {
+        "line": 13,
+        "name": "flash_attn_varlen_qkvpacked_func",
+        "text": "def flash_attn_varlen_qkvpacked_func(qkv, cu_seqlens, max_seqlen, dropout_p, causal=False):"
+      },
+      {
+        "line": 45,
+        "name": "modulate",
+        "text": "def modulate(x, shift, scale):"
+      },
+      {
+        "line": 54,
+        "name": "__init__",
+        "text": "def __init__(self, dim):"
+      },
+      {
+        "line": 58,
+        "name": "forward",
+        "text": "def forward(self, x):"
+      },
+      {
+        "line": 64,
+        "name": "residual_linear",
+        "text": "def residual_linear(x, W, x_skip, residual_scale):"
+      },
+      {
+        "line": 83,
+        "name": "__init__",
+        "text": "def __init__(self, hidden_size, frequency_embedding_size=256, silu=True):"
+      },
+      {
+        "line": 94,
+        "name": "timestep_embedding",
+        "text": "def timestep_embedding(t, dim, max_period=10000):"
+      },
+      {
+        "line": 114,
+        "name": "forward",
+        "text": "def forward(self, t):"
+      },
+      {
+        "line": 124,
+        "name": "__init__",
+        "text": "def __init__(self, num_classes, cond_size):"
+      },
+      {
+        "line": 131,
+        "name": "forward",
+        "text": "def forward(self, labels):"
+      },
+      {
+        "line": 143,
+        "name": "__init__",
+        "text": "def __init__(self, dim, n_heads, cond_dim, mlp_ratio=4, dropout=0.1):"
+      },
+      {
+        "line": 168,
+        "name": "_get_bias_dropout_scale",
+        "text": "def _get_bias_dropout_scale(self):"
+      },
+      {
+        "line": 176,
+        "name": "forward",
+        "text": "def forward(self, x, rotary_cos_sin, c, seqlens=None):"
+      },
+      {
+        "line": 217,
+        "name": "__init__",
+        "text": "def __init__(self, dim, vocab_dim):"
+      },
+      {
+        "line": 226,
+        "name": "forward",
+        "text": "def forward(self, x):"
+      },
+      {
+        "line": 231,
+        "name": "__init__",
+        "text": "def __init__(self, hidden_size, out_channels, cond_dim):"
+      },
+      {
+        "line": 243,
+        "name": "forward",
+        "text": "def forward(self, x, c):"
+      },
+      {
+        "line": 251,
+        "name": "__init__",
+        "text": "def __init__(self, config):"
+      },
+      {
+        "line": 275,
+        "name": "_get_bias_dropout_scale",
+        "text": "def _get_bias_dropout_scale(self):"
+      },
+      {
+        "line": 283,
+        "name": "forward",
+        "text": "def forward(self, indices, sigma):"
+      }
+    ],
+    "class_defs": [
+      {
+        "line": 53,
+        "name": "LayerNorm",
+        "text": "class LayerNorm(nn.Module):"
+      },
+      {
+        "line": 79,
+        "name": "TimestepEmbedder",
+        "text": "class TimestepEmbedder(nn.Module):"
+      },
+      {
+        "line": 120,
+        "name": "LabelEmbedder",
+        "text": "class LabelEmbedder(nn.Module):"
+      },
+      {
+        "line": 141,
+        "name": "DDiTBlock",
+        "text": "class DDiTBlock(nn.Module):"
+      },
+      {
+        "line": 216,
+        "name": "EmbeddingLayer",
+        "text": "class EmbeddingLayer(nn.Module):"
+      },
+      {
+        "line": 230,
+        "name": "DDitFinalLayer",
+        "text": "class DDitFinalLayer(nn.Module):"
+      },
+      {
+        "line": 250,
+        "name": "SEDD",
+        "text": "class SEDD(nn.Module, PyTorchModelHubMixin):"
+      }
+    ],
+    "loss_mentions": [],
+    "model_forward": [
+      {
+        "line": 58,
+        "text": "def forward(self, x):"
+      },
+      {
+        "line": 114,
+        "text": "def forward(self, t):"
+      },
+      {
+        "line": 131,
+        "text": "def forward(self, labels):"
+      },
+      {
+        "line": 176,
+        "text": "def forward(self, x, rotary_cos_sin, c, seqlens=None):"
+      },
+      {
+        "line": 226,
+        "text": "def forward(self, x):"
+      },
+      {
+        "line": 243,
+        "text": "def forward(self, x, c):"
+      },
+      {
+        "line": 283,
+        "text": "def forward(self, indices, sigma):"
+      }
+    ],
+    "tokenizer_encode": [
+      {
+        "line": 15,
+        "text": "seq_len = max_seqlen"
+      },
+      {
+        "line": 19,
+        "text": "qkv = qkv.view(batch_size, seq_len, three, n_heads, head_dim)"
+      },
+      {
+        "line": 31,
+        "text": "return out.view(batch_size * seq_len, n_heads, head_dim)"
+      },
+      {
+        "line": 177,
+        "text": "batch_size, seq_len = x.shape[0], x.shape[1]"
+      },
+      {
+        "line": 198,
+        "text": "0, (batch_size + 1) * seq_len, step=seq_len,"
+      },
+      {
+        "line": 204,
+        "text": "qkv, cu_seqlens, seq_len, 0., causal=False)"
+      }
+    ]
+  }
+}

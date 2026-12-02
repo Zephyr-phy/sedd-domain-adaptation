@@ -1,0 +1,369 @@
+{
+  "created_at": "2026-07-06T16:31:32",
+  "stage": "stage10_reward_ablation",
+  "input_raw_dir": "/home/asus/SEDD-TakeHome/outputs/stage9_reward_candidates/raw_candidates",
+  "num_candidates": 64,
+  "reward_functions": [
+    "balanced_reward",
+    "keyword_heavy_reward",
+    "off_topic_strict_reward",
+    "anti_repetition_reward",
+    "clean_symbol_reward",
+    "coherence_proxy_reward"
+  ],
+  "best_by_reward": {
+    "balanced_reward": {
+      "model": "domain_sft_v2_240",
+      "seed": 3013,
+      "score": 481.2852617247004,
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage9_reward_candidates/raw_candidates/domain_sft_v2_240_candidate_seed3013.txt",
+      "preview": "Score entropy is calculated. We tuned to be reliable net error\n\nFor each model with,, Now my estimator predicts a discrete noise (of dark polarization particles), rather than a progressive continuous noise, which is the number distribution at the time.\n\nSO II: NUR, II: LRE /1 (TL S S | FIR E) (TL R = 0, SO III: AUBt | RII G S | RR Q | LR)\n\nWe put among SOM (posit:m), the average size of alphaR = 1|ll (mean mass of alphaR \u2212 1). This considers the {gr}en and parameter uncertainties of individual samples. Moreover, the noise noise is steeper and the interaction noise is smaller. In other words, detection estimates are constant. Thus, samples always include design exact noise in the model. We tuned to avoid some diffusion of noise, filtering noise < 0 implying noise of samples 1 and discourse."
+    },
+    "keyword_heavy_reward": {
+      "model": "domain_sft_v2_240",
+      "seed": 3013,
+      "score": 866.0690473301788,
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage9_reward_candidates/raw_candidates/domain_sft_v2_240_candidate_seed3013.txt",
+      "preview": "Score entropy is calculated. We tuned to be reliable net error\n\nFor each model with,, Now my estimator predicts a discrete noise (of dark polarization particles), rather than a progressive continuous noise, which is the number distribution at the time.\n\nSO II: NUR, II: LRE /1 (TL S S | FIR E) (TL R = 0, SO III: AUBt | RII G S | RR Q | LR)\n\nWe put among SOM (posit:m), the average size of alphaR = 1|ll (mean mass of alphaR \u2212 1). This considers the {gr}en and parameter uncertainties of individual samples. Moreover, the noise noise is steeper and the interaction noise is smaller. In other words, detection estimates are constant. Thus, samples always include design exact noise in the model. We tuned to avoid some diffusion of noise, filtering noise < 0 implying noise of samples 1 and discourse."
+    },
+    "off_topic_strict_reward": {
+      "model": "domain_sft_v2_240",
+      "seed": 3013,
+      "score": 465.7747132014936,
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage9_reward_candidates/raw_candidates/domain_sft_v2_240_candidate_seed3013.txt",
+      "preview": "Score entropy is calculated. We tuned to be reliable net error\n\nFor each model with,, Now my estimator predicts a discrete noise (of dark polarization particles), rather than a progressive continuous noise, which is the number distribution at the time.\n\nSO II: NUR, II: LRE /1 (TL S S | FIR E) (TL R = 0, SO III: AUBt | RII G S | RR Q | LR)\n\nWe put among SOM (posit:m), the average size of alphaR = 1|ll (mean mass of alphaR \u2212 1). This considers the {gr}en and parameter uncertainties of individual samples. Moreover, the noise noise is steeper and the interaction noise is smaller. In other words, detection estimates are constant. Thus, samples always include design exact noise in the model. We tuned to avoid some diffusion of noise, filtering noise < 0 implying noise of samples 1 and discourse."
+    },
+    "anti_repetition_reward": {
+      "model": "domain_sft_v2_240",
+      "seed": 3013,
+      "score": 369.9751351424219,
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage9_reward_candidates/raw_candidates/domain_sft_v2_240_candidate_seed3013.txt",
+      "preview": "Score entropy is calculated. We tuned to be reliable net error\n\nFor each model with,, Now my estimator predicts a discrete noise (of dark polarization particles), rather than a progressive continuous noise, which is the number distribution at the time.\n\nSO II: NUR, II: LRE /1 (TL S S | FIR E) (TL R = 0, SO III: AUBt | RII G S | RR Q | LR)\n\nWe put among SOM (posit:m), the average size of alphaR = 1|ll (mean mass of alphaR \u2212 1). This considers the {gr}en and parameter uncertainties of individual samples. Moreover, the noise noise is steeper and the interaction noise is smaller. In other words, detection estimates are constant. Thus, samples always include design exact noise in the model. We tuned to avoid some diffusion of noise, filtering noise < 0 implying noise of samples 1 and discourse."
+    },
+    "clean_symbol_reward": {
+      "model": "domain_sft_v2_240",
+      "seed": 3013,
+      "score": 459.9199795095779,
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage9_reward_candidates/raw_candidates/domain_sft_v2_240_candidate_seed3013.txt",
+      "preview": "Score entropy is calculated. We tuned to be reliable net error\n\nFor each model with,, Now my estimator predicts a discrete noise (of dark polarization particles), rather than a progressive continuous noise, which is the number distribution at the time.\n\nSO II: NUR, II: LRE /1 (TL S S | FIR E) (TL R = 0, SO III: AUBt | RII G S | RR Q | LR)\n\nWe put among SOM (posit:m), the average size of alphaR = 1|ll (mean mass of alphaR \u2212 1). This considers the {gr}en and parameter uncertainties of individual samples. Moreover, the noise noise is steeper and the interaction noise is smaller. In other words, detection estimates are constant. Thus, samples always include design exact noise in the model. We tuned to avoid some diffusion of noise, filtering noise < 0 implying noise of samples 1 and discourse."
+    },
+    "coherence_proxy_reward": {
+      "model": "domain_sft_v2_240",
+      "seed": 3013,
+      "score": 369.864857578086,
+      "file": "/home/asus/SEDD-TakeHome/outputs/stage9_reward_candidates/raw_candidates/domain_sft_v2_240_candidate_seed3013.txt",
+      "preview": "Score entropy is calculated. We tuned to be reliable net error\n\nFor each model with,, Now my estimator predicts a discrete noise (of dark polarization particles), rather than a progressive continuous noise, which is the number distribution at the time.\n\nSO II: NUR, II: LRE /1 (TL S S | FIR E) (TL R = 0, SO III: AUBt | RII G S | RR Q | LR)\n\nWe put among SOM (posit:m), the average size of alphaR = 1|ll (mean mass of alphaR \u2212 1). This considers the {gr}en and parameter uncertainties of individual samples. Moreover, the noise noise is steeper and the interaction noise is smaller. In other words, detection estimates are constant. Thus, samples always include design exact noise in the model. We tuned to avoid some diffusion of noise, filtering noise < 0 implying noise of samples 1 and discourse."
+    }
+  },
+  "model_top1_counts": {
+    "domain_sft_v2_240": 6
+  },
+  "model_top10_counts": {
+    "domain_sft_v2_240": 36,
+    "domain_sft_v2_120": 24
+  },
+  "aggregate_by_reward": {
+    "balanced_reward": {
+      "domain_sft_v2_240": {
+        "n": 32,
+        "mean": 280.7321131005628,
+        "std": 70.15988905422903,
+        "min": 141.31236170032926,
+        "max": 481.2852617247004
+      },
+      "domain_sft_v2_120": {
+        "n": 32,
+        "mean": 215.93130016002598,
+        "std": 92.26673541172129,
+        "min": 76.07751908201425,
+        "max": 455.21931765063164
+      }
+    },
+    "keyword_heavy_reward": {
+      "domain_sft_v2_240": {
+        "n": 32,
+        "mean": 500.8734976113499,
+        "std": 127.70225977868805,
+        "min": 252.41977776290312,
+        "max": 866.0690473301788
+      },
+      "domain_sft_v2_120": {
+        "n": 32,
+        "mean": 382.6420693986676,
+        "std": 165.87408871328643,
+        "min": 134.35411864146306,
+        "max": 806.8648386722203
+      }
+    },
+    "off_topic_strict_reward": {
+      "domain_sft_v2_240": {
+        "n": 32,
+        "mean": 247.34076185562384,
+        "std": 73.1200850554938,
+        "min": 98.47416541385711,
+        "max": 465.7747132014936
+      },
+      "domain_sft_v2_120": {
+        "n": 32,
+        "mean": 193.53524667328622,
+        "std": 93.23509105495597,
+        "min": 60.61555504328672,
+        "max": 439.88555805983884
+      }
+    },
+    "anti_repetition_reward": {
+      "domain_sft_v2_240": {
+        "n": 32,
+        "mean": 197.01081050946414,
+        "std": 60.77514085645274,
+        "min": 77.89989485682793,
+        "max": 369.9751351424219
+      },
+      "domain_sft_v2_120": {
+        "n": 32,
+        "mean": 140.16963792134172,
+        "std": 79.78474943580176,
+        "min": 14.392871779109685,
+        "max": 343.72699028490274
+      }
+    },
+    "clean_symbol_reward": {
+      "domain_sft_v2_240": {
+        "n": 32,
+        "mean": 259.87570574574374,
+        "std": 70.18143194154666,
+        "min": 120.32838675098316,
+        "max": 459.9199795095779
+      },
+      "domain_sft_v2_120": {
+        "n": 32,
+        "mean": 194.1459334366213,
+        "std": 92.66124072833428,
+        "min": 52.213321551150045,
+        "max": 434.07612789510193
+      }
+    },
+    "coherence_proxy_reward": {
+      "domain_sft_v2_240": {
+        "n": 32,
+        "mean": 217.40321195685166,
+        "std": 52.388164571032895,
+        "min": 112.57033574970453,
+        "max": 369.864857578086
+      },
+      "domain_sft_v2_120": {
+        "n": 32,
+        "mean": 170.7506730454334,
+        "std": 68.75152659504477,
+        "min": 64.8936017622048,
+        "max": 348.41791591364495
+      }
+    }
+  },
+  "robust_top_candidates": [
+    {
+      "key": "domain_sft_v2_240::seed3013",
+      "model": "domain_sft_v2_240",
+      "seed": 3013,
+      "top10_appearances": 6,
+      "features": {
+        "words": 711,
+        "domain_hits": 67,
+        "target_hits": 27,
+        "off_topic_hits": 0,
+        "repetition_ratio": 0.4978902953586498,
+        "symbol_ratio": 0.016826411075612353,
+        "sentence_quality": 12,
+        "file": "/home/asus/SEDD-TakeHome/outputs/stage9_reward_candidates/raw_candidates/domain_sft_v2_240_candidate_seed3013.txt",
+        "preview": "Score entropy is calculated. We tuned to be reliable net error\n\nFor each model with,, Now my estimator predicts a discrete noise (of dark polarization particles), rather than a progressive continuous noise, which is the number distribution at the time.\n\nSO II: NUR, II: LRE /1 (TL S S | FIR E) (TL R = 0, SO III: AUBt | RII G S | RR Q | LR)\n\nWe put among SOM (posit:m), the average size of alphaR = 1|ll (mean mass of alphaR \u2212 1). This considers the {gr}en and parameter uncertainties of individual samples. Moreover, the noise noise is steeper and the interaction noise is smaller. In other words, detection estimates are constant. Thus, samples always include design exact noise in the model. We tuned to avoid some diffusion of noise, filtering noise < 0 implying noise of samples 1 and discourse."
+      }
+    },
+    {
+      "key": "domain_sft_v2_120::seed2001",
+      "model": "domain_sft_v2_120",
+      "seed": 2001,
+      "top10_appearances": 6,
+      "features": {
+        "words": 782,
+        "domain_hits": 93,
+        "target_hits": 11,
+        "off_topic_hits": 0,
+        "repetition_ratio": 0.5332480818414322,
+        "symbol_ratio": 0.01571594877764843,
+        "sentence_quality": 12,
+        "file": "/home/asus/SEDD-TakeHome/outputs/stage9_reward_candidates/raw_candidates/domain_sft_v2_120_candidate_seed2001.txt",
+        "preview": "Score entropy is 0.01 since we fit the max to the expected curve fits for. Thus learning the confidence fit of the log co as biased:\n\n2_{n} [32] is close to the rule, shading ,\n\n: \"The probability we obtain over a activity is so wide that incomplete \u201ctests\u201c are limited to those averages. A polarization, which is one side tendency of Equation Marxism [3] is to formulate the distribution of entropy how random one can find an approximate rate estimate. These rate probabilities (the usual values of the input probability) usually represent the norm. As an example of this we consider using the average of the frequency diversity for assessing an environment in an environment, since most scores would likely have min or no input signal or problems\".[14] In our performance simulation, we can use the"
+      }
+    },
+    {
+      "key": "domain_sft_v2_120::seed2027",
+      "model": "domain_sft_v2_120",
+      "seed": 2027,
+      "top10_appearances": 6,
+      "features": {
+        "words": 822,
+        "domain_hits": 74,
+        "target_hits": 15,
+        "off_topic_hits": 1,
+        "repetition_ratio": 0.44282238442822386,
+        "symbol_ratio": 0.01245262587980509,
+        "sentence_quality": 12,
+        "file": "/home/asus/SEDD-TakeHome/outputs/stage9_reward_candidates/raw_candidates/domain_sft_v2_120_candidate_seed2027.txt",
+        "preview": "Score entropy is different from being predicted to compute but serves a different purpose. It serves other purposes that more sensitive models provide dimensional corroborating structures, small effect size and credible assumptions beyond the use of plausible likelihood calculations. In a simple way, for example, transmission of statistical statistics works on the level of TCP connection only. In a design model based on a backbone model, the assesment of raw data, in whose'' protocol may an option is used, is tracked in the network through TCP or UDP.\n\nWith respect to noisy computational noise with CFNiant naturalization the empirically placed unit probability cannot be calculated but statistics work just fine to be applied to network data-access, indicating need to use the probability of "
+      }
+    },
+    {
+      "key": "domain_sft_v2_240::seed3005",
+      "model": "domain_sft_v2_240",
+      "seed": 3005,
+      "top10_appearances": 6,
+      "features": {
+        "words": 787,
+        "domain_hits": 65,
+        "target_hits": 20,
+        "off_topic_hits": 2,
+        "repetition_ratio": 0.49682337992376113,
+        "symbol_ratio": 0.012451361867704281,
+        "sentence_quality": 12,
+        "file": "/home/asus/SEDD-TakeHome/outputs/stage9_reward_candidates/raw_candidates/domain_sft_v2_240_candidate_seed3005.txt",
+        "preview": "Score entropy is deterministically determined by the skilled cytolic resulting in a dispersion(aid distribution of binary information for input-level constructs. The ES useful contains our uncertainty measure and the functions A, B:,6, Conf), are normalized (combined) by Faced smoot model variables such as the g state, the state frequency for population T, and the signal SIC quantification link. Also, in order that g is overestimated, the given optimal density distribution will also be shown. The generator and g are best displayed if they satisfy the non-spreading information constraints.\n\nThe input probability state in each circuit is dependent on the external signal SIC (non-linearizes the generation rate with low densities for-pass sequence, as described in previous).\n\nOne condition of "
+      }
+    },
+    {
+      "key": "domain_sft_v2_120::seed2007",
+      "model": "domain_sft_v2_120",
+      "seed": 2007,
+      "top10_appearances": 6,
+      "features": {
+        "words": 696,
+        "domain_hits": 44,
+        "target_hits": 25,
+        "off_topic_hits": 0,
+        "repetition_ratio": 0.47126436781609193,
+        "symbol_ratio": 0.015804286642130332,
+        "sentence_quality": 12,
+        "file": "/home/asus/SEDD-TakeHome/outputs/stage9_reward_candidates/raw_candidates/domain_sft_v2_120_candidate_seed2007.txt",
+        "preview": "Score entropy is either invariant to the modular noise vector, or another defining the product of the DMK: the diversity values introduce noise, therefore overfitting is a bottleneck in E-model assembly because on spectrum classification parameters build rigidity. The curve of a Gaoch (purgreen) curve whose Naole components is the class of \u2018IR' is simulated roughly by the following O-values.\n\nThe binning approach comes from experiments.\n\nClimbers have satisfied Kolmikor's failure we know the role of the nonlinear team and transformations we can manipulate with Laoulli. We proved that interfixropy was simple by externalizer-cycle transformation that fired limit spectral quantification which refer to the term.\n\nExactropy describes the \u201cmass by decomposition\u201d time-dimensional variance so appr"
+      }
+    },
+    {
+      "key": "domain_sft_v2_240::seed3020",
+      "model": "domain_sft_v2_240",
+      "seed": 3020,
+      "top10_appearances": 6,
+      "features": {
+        "words": 757,
+        "domain_hits": 62,
+        "target_hits": 14,
+        "off_topic_hits": 0,
+        "repetition_ratio": 0.4570673712021136,
+        "symbol_ratio": 0.011291600633914422,
+        "sentence_quality": 12,
+        "file": "/home/asus/SEDD-TakeHome/outputs/stage9_reward_candidates/raw_candidates/domain_sft_v2_240_candidate_seed3020.txt",
+        "preview": "Score entropy is not constant. Furthermore, the media distribution interacts with the duration in the predictor time by scaling the length of the time to a pixel. In fuzzy game, the random forgo Internet proxy distribution i.e. network speed had increased chance entropy. as predicted by network. This simulation can use this benchmark to show predictability. Example: an approximate trajectory at response time (ranking to generalization) at pXmax . compute when calculates a close against the dynamic network processing metric (TimeWeight) at 0LE, with a width of g(pXmax)\n\nImproving the noise game\n\nGo team had implemented IGLo, a simpler implementation. It supports two dts- nuisance propagation problems related to the decision of an input or another non-sync. Hence, when found mesedibitable he"
+      }
+    },
+    {
+      "key": "domain_sft_v2_120::seed2029",
+      "model": "domain_sft_v2_120",
+      "seed": 2029,
+      "top10_appearances": 6,
+      "features": {
+        "words": 739,
+        "domain_hits": 68,
+        "target_hits": 10,
+        "off_topic_hits": 0,
+        "repetition_ratio": 0.48579161028416784,
+        "symbol_ratio": 0.012389380530973451,
+        "sentence_quality": 12,
+        "file": "/home/asus/SEDD-TakeHome/outputs/stage9_reward_candidates/raw_candidates/domain_sft_v2_120_candidate_seed2029.txt",
+        "preview": "Score entropy is finite quantities. These verification algorithms do thewhere \"equilibria\" are the ordered values quality-limits. Note the decay via . Update the by below. A data set is needed for the scoring to measure the distributional power of , and Nash rule assumptions.\n\nHere is the final step in making the cake:\n\nUsing the Matlab scoring dataset to capture the values of the clusters. Slotted edges show off the interaction of the filtering feature address. And so on.\n\nStep 4: Results:\n\nStep 5:\n\nSo that observation chain has been expressed.<|endoftext|>Combo issue correction. Because the model data are not traditional statistical tests the ATLAS shows poor results in testing maximum- in-endness.\nTechnical paper Additional details\n\nAlthough regions can be included (see Distribution) of"
+      }
+    },
+    {
+      "key": "domain_sft_v2_240::seed3027",
+      "model": "domain_sft_v2_240",
+      "seed": 3027,
+      "top10_appearances": 6,
+      "features": {
+        "words": 789,
+        "domain_hits": 53,
+        "target_hits": 17,
+        "off_topic_hits": 0,
+        "repetition_ratio": 0.47528517110266155,
+        "symbol_ratio": 0.012201686703750225,
+        "sentence_quality": 12,
+        "file": "/home/asus/SEDD-TakeHome/outputs/stage9_reward_candidates/raw_candidates/domain_sft_v2_240_candidate_seed3027.txt",
+        "preview": "Score entropy is handled flagrantly by increasing threshold estimate fd and the width of noise playing close to average. Entropy estimates going from probable to informative without a threshold parameter via accumulated noise can strongly affect loss of maximal estimate fd. When we randomly try settings for convez cell and install the noise distributions within a context where ensemble size includes Maximum variance parameter we analyse at a basic analysis considering the model series in ( 4 after 5 ). This work is similar to similar approaches: Conversion.The reponse of a change) ) ensures when the value differs from completely alone provokes the positive value from the approximation.\n\nRecently we introduced a non probability quantitative model approach, based on the function\u03bbdetection me"
+      }
+    },
+    {
+      "key": "domain_sft_v2_240::seed3021",
+      "model": "domain_sft_v2_240",
+      "seed": 3021,
+      "top10_appearances": 5,
+      "features": {
+        "words": 755,
+        "domain_hits": 62,
+        "target_hits": 14,
+        "off_topic_hits": 1,
+        "repetition_ratio": 0.4754966887417219,
+        "symbol_ratio": 0.019334880123743233,
+        "sentence_quality": 12,
+        "file": "/home/asus/SEDD-TakeHome/outputs/stage9_reward_candidates/raw_candidates/domain_sft_v2_240_candidate_seed3021.txt",
+        "preview": "Score entropy is relevant variable using some factor (g to end/mm). However, it also can only influence part of the model. Another fit would develop using the distribution ABN\\HS that is \u03c9 which could again strengthen fit constraints to random factors. In particular, the noise model would be nontraditional and will mod onto variance among multiple classes conditional on weak associativity of available temporal coherence (and not random variance). Therefore, we should re-train Matlab networks:\n\nIs simple, the H yield for the model entropy corresponds to rules H for k. E function retains the constant \u0394x and is assumed to be the covaryer (because the modulus will have 1.) Even if multiple ray-fit components should be considered (just as the multiplier), no cause is provide for such continuous"
+      }
+    },
+    {
+      "key": "domain_sft_v2_240::seed3011",
+      "model": "domain_sft_v2_240",
+      "seed": 3011,
+      "top10_appearances": 5,
+      "features": {
+        "words": 720,
+        "domain_hits": 63,
+        "target_hits": 13,
+        "off_topic_hits": 1,
+        "repetition_ratio": 0.43472222222222223,
+        "symbol_ratio": 0.012585812356979404,
+        "sentence_quality": 12,
+        "file": "/home/asus/SEDD-TakeHome/outputs/stage9_reward_candidates/raw_candidates/domain_sft_v2_240_candidate_seed3011.txt",
+        "preview": "Score entropy is used.The learning methods for our model uses the following response-interceptive methods (for the policy environment, with future realism and task duration < 1): (3) expected success rates with 1 lower input noise and time noise , 1 control parameter-based Gaussian likelihoods; (5) expected utility with 1 U marginal estimate coefficients . For models with a better neural ensemble, 1 mean . The result approximations, value = 45, for temporal distributions in this dataset are computed from a non-scrametric decision process. From anyencoding ionisinger uncertainty can be calculated by specifying R-mode values like noise noisemax loss and frustrator pricewaf probabilitytransistor Raunder cost hidden probabilities noise noise, input noise probability and time noise . control pa"
+      }
+    },
+    {
+      "key": "domain_sft_v2_240::seed3029",
+      "model": "domain_sft_v2_240",
+      "seed": 3029,
+      "top10_appearances": 1,
+      "features": {
+        "words": 704,
+        "domain_hits": 69,
+        "target_hits": 8,
+        "off_topic_hits": 0,
+        "repetition_ratio": 0.4701704545454546,
+        "symbol_ratio": 0.011573165947430365,
+        "sentence_quality": 12,
+        "file": "/home/asus/SEDD-TakeHome/outputs/stage9_reward_candidates/raw_candidates/domain_sft_v2_240_candidate_seed3029.txt",
+        "preview": "Score entropy is correct with with the Maxwell-Carrier-Douglas alternative distribution wherever Galen evolves (1990s) and regression introduces the random-bias rule (2006s). The scale initializures are assessed for outlier and influence.\n\nDotent normalisation effects were quantified. We return the multivariate connection to the linear staircase fragility model. Figure 2. column similarity, the instrumental measure under detail spatial analysis diffusion procedure. The excluded cubicetrics in Fig. 3 are spatially probabatic and could be estimated using a s-style plane. Besides variance, appearance sheets were scaled by several other parameters,where density variability was sensitive to sample deconcentration.\n\nThe prior strength of descent test is because of the selective nature of model p"
+      }
+    },
+    {
+      "key": "domain_sft_v2_240::seed3026",
+      "model": "domain_sft_v2_240",
+      "seed": 3026,
+      "top10_appearances": 1,
+      "features": {
+        "words": 765,
+        "domain_hits": 71,
+        "target_hits": 7,
+        "off_topic_hits": 0,
+        "repetition_ratio": 0.4745098039215686,
+        "symbol_ratio": 0.01284262986390646,
+        "sentence_quality": 12,
+        "file": "/home/asus/SEDD-TakeHome/outputs/stage9_reward_candidates/raw_candidates/domain_sft_v2_240_candidate_seed3026.txt",
+        "preview": "Score entropy is given given by Calb and conventional Krinsky-Decanlihood Score (KAT): which removes the variance and amount-to-fit threshold calculate fit to define an edv/log expression as an N**entropy function. The discussion at this point is whether entropy is adapted to model in terms of an approximating Eqentropy. Trick performed step takes the leaf from Lambne and Lapouta's algorithm: by what predictions can we make, if we want to assess the incidence of randomness in the various models, where do we start?\n\nWe shall start with the intuition's the utility ofropy tree. We know where the T1 entropy is. It is thus a simple method to convince the entropy given by the current VP1 entropy sequence and then introduce the Gaussian nuisance density PFT. To test the interpretation, we can run"
+      }
+    }
+  ]
+}
